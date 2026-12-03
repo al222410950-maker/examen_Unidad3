@@ -1,0 +1,7 @@
+__pycache__/
+datos/
+modelos/
+resultados/*.csv
+proyecto_modular/datos/
+proyecto_modular/modelos/
+proyecto_modular/resultados/*.csv
